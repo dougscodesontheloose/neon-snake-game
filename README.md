@@ -1,7 +1,7 @@
 # 🐍 NEON SNAKE
 ### *Where rhythm meets pixels, and code becomes cosmos*
 
-[![Version](https://img.shields.io/badge/version-1.5-cyan.svg)](https://github.com/yourusername/neon-snake)
+[![Version](https://img.shields.io/badge/version-1.5-cyan.svg)](https://github.com/dougscodesontheloose/neon-snake-game)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
 [![Web Audio](https://img.shields.io/badge/Web%20Audio-API-ff69b4.svg)]()
@@ -54,10 +54,10 @@ Neon Snake transcende o conceito tradicional de jogo para se tornar uma **experi
 
 ```bash
 # Clone o repositório
-git clone https://github.com/yourusername/neon-snake.git
+git clone https://github.com/dougscodesontheloose/neon-snake-game.git
 
 # Entre no diretório
-cd neon-snake
+cd neon-snake-game
 
 # Abra o arquivo HTML no navegador
 open index.html
@@ -210,17 +210,7 @@ Contribuições são bem-vindas! Por favor, siga estas diretrizes:
 
 ## 📜 **Licença**
 
-Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICENSE) para detalhes.
-
-```
-MIT License
-
-Copyright (c) 2024 Doug
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction...
-```
+O código original deste projeto é distribuído sob a **MIT License**. Consulte o texto integral em [`LICENSE`](LICENSE). A licença permite utilização, modificação e redistribuição, inclusive comercial, desde que os avisos exigidos sejam preservados. Recursos de terceiros, quando presentes, mantêm seus próprios direitos.
 
 ---
 
@@ -239,10 +229,10 @@ in the Software without restriction...
 
 ## 📡 **Links**
 
-- 🎮 **[Jogar Agora](https://yourusername.github.io/neon-snake)** *(Deploy pendente)*
-- 📦 **[GitHub Repository](https://github.com/yourusername/neon-snake)**
-- 🎨 **[Itch.io Page](https://yourusername.itch.io/neon-snake)** *(Em breve)*
-- 📝 **[Dev Blog](https://medium.com/@yourusername)** *(Documentação do processo)*
+- 🎮 **[Jogar Agora](https://dougscodesontheloose.github.io/neon-snake-game)** *(Deploy pendente)*
+- 📦 **[GitHub Repository](https://github.com/dougscodesontheloose/neon-snake-game)**
+- 🎨 **[Itch.io Page](https://itch.io/)** *(Em breve)*
+- 📝 **[Dev Blog](https://medium.com/)** *(Documentação do processo)*
 
 ---
 
